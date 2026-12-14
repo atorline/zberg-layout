@@ -1,0 +1,9 @@
+[package]
+name = "zberg-layout"
+version = "0.0.1"
+edition = "2024"
+license = "MIT"
+description = "Reserved name for zberg-layout, a native Rust UI toolkit by Atorline. Work in progress."
+repository = "https://github.com/atorline/zberg-layout"
+
+[dependencies]
